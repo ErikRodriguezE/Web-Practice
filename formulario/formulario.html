@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de registro</title>
+</head>
+<body>
+    <h1>Formulario de registro para inscripcion a gimnacio</h1>
+    <form action="/procesar-registro" method="post" style="width: 200px;" >
+
+         <label for="nombre">Nombre</label>
+         <input type="text" name="nombre" id="nombre" required>
+
+         <br><label for="edad">Edad</label>
+         <input type="number" name="edad" id="edad">
+
+         <br><label for="email">Email</label>
+         <input type="email" name="email" id="email" placeholder="ejemplo@correo.com">
+
+         <br><label for="password">Contraseña</label>
+         <input type="password" name="password" id="password">
+
+
+         <br><label for="ciudad">Ciudad</label><br>
+         <select name="ciudad" id="ciudad">
+
+            <option value = "">seleccione ciudad</option>
+            <option value =  "bog">Bogota</option>
+            <option value = "med">Medellin</option>
+            <option value = "car" >Cartagena</option>
+            <option value = "cal">Cali</option>
+         </select>
+        
+         <br><label for="genero">Genero</label><br>
+
+         <label for="masculino">Masculino</label>
+         <input type="radio" id="masculino" name="genero" value="masculino">
+
+         <label for="femenino">Femenino</label>
+         <input type="radio" id="femenino" name="genero" value="femenino">
+         
+         
+         <br><button type="submit" id="btnenviar">Enviar</button>
+         
+    </form>
+    <footer>
+        <p>&copy; 2025 empresa xxxx. todos los derechos reservados</p>
+    </footer>
+</body>
+</html>

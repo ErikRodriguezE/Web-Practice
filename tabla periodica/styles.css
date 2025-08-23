@@ -1,0 +1,101 @@
+table{
+    background-color:#ffffff;
+}
+
+tr{
+    background-color: rgb(0, 0, 0);
+}
+td{
+    background-color:rgb(255, 255, 255)
+}
+
+
+
+
+.element{
+    border: 1x solid rgb(121, 120, 120);
+    padding: 4px;
+    width: 65px;
+    height: 65px;
+    text-align: center;
+    /* background-color: rgb(255, 148, 148); */
+}
+.element .number{
+    font-size: 10px;
+    text-align: left;
+}
+.element .symbol{
+    font-size: 20px;
+    text-align: center;
+    font-weight: bold;
+}
+.element .atomicMass{
+    font-size: 13px;
+    text-align: center;
+}
+.element :hover{
+    transform: scale(1.1);
+}
+.nonMetal{
+    background-color: gray;
+}
+.nobleGas{
+    background-color: blue;
+}
+.alcalineMetals{
+    background-color: rgb(255, 255, 0);
+}
+.alacalinoFerreo{
+    background-color: rgb(255, 0, 0);
+}
+.metaloides{
+    background-color: greenyellow;
+}
+.otherMetals{
+    background-color: green;
+}
+.halogenos{
+    background-color: rgb(0, 247, 255);
+}
+.metalTr{
+    background-color: blueviolet;
+
+}
+.Lantanidos{
+    background-color: rgb(205, 91, 92);
+}
+.Actinidos{
+    background-color: peru;
+}
+
+.leyenda {
+    margin-top: 20px;
+    color: rgb(0, 0, 0);
+    font-family: Arial, sans-serif;
+}
+
+.leyenda h2 {
+    margin-bottom: 10px;
+}
+
+.leyenda ul {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 columnas */
+    gap: 8px;
+}
+
+.leyenda li {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+}
+
+.cuadro {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    margin-right: 8px;
+    border: 1px solid #333;
+}
